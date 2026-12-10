@@ -24,7 +24,7 @@ if [ "${1:-}" = "--link" ]; then
   echo "Symlinked ${TARGET_DIR} -> ${REPO_ROOT}"
 else
   mkdir -p "${TARGET_DIR}"
-  for entry in plugin.json mcp_config.json README.md README.zh-CN.md LICENSE assets dist skills examples; do
+  for entry in plugin.json mcp_config.json README.md README_EN.md CHANGELOG.md LICENSE assets dist skills examples; do
     if [ -e "${REPO_ROOT}/${entry}" ]; then
       cp -R "${REPO_ROOT}/${entry}" "${TARGET_DIR}/"
     fi

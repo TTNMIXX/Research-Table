@@ -46,7 +46,7 @@ if ($Link) {
 } else {
   Write-Host "Installing Research-Table plugin bundle to $TargetDir ..." -ForegroundColor Cyan
   New-Item -ItemType Directory -Force -Path $TargetDir | Out-Null
-  foreach ($entry in @("plugin.json", "mcp_config.json", "README.md", "README.zh-CN.md", "LICENSE", "assets", "dist", "skills", "examples")) {
+  foreach ($entry in @("plugin.json", "mcp_config.json", "README.md", "README_EN.md", "CHANGELOG.md", "LICENSE", "assets", "dist", "skills", "examples")) {
     $src = Join-Path $RepoRoot $entry
     if (Test-Path $src) {
       Copy-Item -Recurse -Force $src (Join-Path $TargetDir $entry)
