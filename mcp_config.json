@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "table": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/dist/mcp-server.cjs",
+        "--data_dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}

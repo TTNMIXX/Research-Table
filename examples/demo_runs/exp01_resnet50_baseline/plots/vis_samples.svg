@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="180" viewBox="0 0 360 180">
+  <rect width="360" height="180" fill="#0f172a"/>
+  <text x="14" y="24" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="bold">exp01_resnet50_baseline</text>
+  <text x="14" y="40" fill="#94a3b8" font-family="monospace" font-size="10">ResNet50 · StepLR · lr=1e-3</text>
+  <!-- Ground Truth tile -->
+  <rect x="14" y="52" width="158" height="112" rx="6" fill="#1e293b" stroke="#334155"/>
+  <text x="22" y="68" fill="#cbd5e1" font-family="monospace" font-size="10">Ground Truth Mask</text>
+  <circle cx="68" cy="115" r="28" fill="#10b981" opacity="0.85"/>
+  <rect x="108" y="88" width="44" height="52" rx="4" fill="#38bdf8" opacity="0.85"/>
+  <!-- Prediction tile -->
+  <rect x="188" y="52" width="158" height="112" rx="6" fill="#1e293b" stroke="#f59e0b"/>
+  <text x="196" y="68" fill="#f59e0b" font-family="monospace" font-size="10">Pred (mIoU 0.745)</text>
+  <circle cx="242" cy="115" r="23" fill="#f59e0b" opacity="0.82"/>
+  <rect x="282" y="94" width="38" height="50" rx="4" fill="#38bdf8" opacity="0.78"/>
+</svg>

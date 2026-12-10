@@ -1,0 +1,7 @@
+backbone: swin_tiny
+lr: 0.003
+optimizer: SGD
+scheduler: poly
+batch_size: 16
+amp: bf16
+weight_decay: 0.0001

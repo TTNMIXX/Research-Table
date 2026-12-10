@@ -1,0 +1,14 @@
+{"step":50,"epoch":1,"train/loss":1.6783,"val/loss":1.7705,"val/mIoU":0.4245}
+{"step":100,"epoch":2,"train/loss":1.5729,"val/loss":1.7389,"val/mIoU":0.4382}
+{"step":150,"epoch":3,"train/loss":1.5071,"val/loss":1.6801,"val/mIoU":0.451}
+{"step":200,"epoch":4,"train/loss":1.4771,"val/loss":1.6078,"val/mIoU":0.4631}
+{"step":250,"epoch":5,"train/loss":1.396,"val/loss":1.53,"val/mIoU":0.4744}
+{"step":300,"epoch":6,"train/loss":1.3157,"val/loss":1.4795,"val/mIoU":0.4851}
+{"step":350,"epoch":7,"train/loss":1.3033,"val/loss":1.4323,"val/mIoU":0.495}
+{"step":400,"epoch":8,"train/loss":1.2139,"val/loss":1.3643,"val/mIoU":0.5044}
+{"step":450,"epoch":9,"train/loss":1.1873,"val/loss":1.3417,"val/mIoU":0.5133}
+{"step":500,"epoch":10,"train/loss":1.1271,"val/loss":1.2709,"val/mIoU":0.5215}
+{"step":550,"epoch":11,"train/loss":1.1138,"val/loss":1.2279,"val/mIoU":0.5293}
+{"step":600,"epoch":12,"train/loss":1.078,"val/loss":1.2191,"val/mIoU":0.5366}
+{"step":650,"epoch":13,"train/loss":4.92,"val/loss":5.48,"val/mIoU":0.312}
+{"step": 700, "epoch": 14, "train/loss": NaN, "val/loss": NaN, "val/mIoU": 0.105}

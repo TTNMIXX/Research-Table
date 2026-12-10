@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none" shape-rendering="geometricPrecision">
+  <defs>
+    <linearGradient id="rtLogoBg" x1="20" y1="16" x2="236" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B2740"/>
+      <stop offset="52%" stop-color="#0E1627"/>
+      <stop offset="100%" stop-color="#070B13"/>
+    </linearGradient>
+    <radialGradient id="rtLogoGlowTL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(70 184) rotate(-38) scale(160 120)">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rtLogoGlowTR" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(194 78) rotate(135) scale(130)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rtLogoRim" x1="24" y1="20" x2="232" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0.58"/>
+      <stop offset="48%" stop-color="#94A3B8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="rtLogoSheen" x1="128" y1="16" x2="128" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rtLogoCurveGrad" x1="56" y1="184" x2="196" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="52%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <linearGradient id="rtLogoAreaGrad" x1="126" y1="82" x2="126" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main Obsidian Squircle Tile -->
+  <rect x="14" y="14" width="228" height="228" rx="58" fill="url(#rtLogoBg)"/>
+  <rect x="14" y="14" width="228" height="228" rx="58" fill="url(#rtLogoGlowTL)"/>
+  <rect x="14" y="14" width="228" height="228" rx="58" fill="url(#rtLogoGlowTR)"/>
+  <path d="M18 72 C18 40, 40 18, 72 18 H184 C216 18, 238 40, 238 72 V102 C182 88, 74 88, 18 102 Z" fill="url(#rtLogoSheen)"/>
+  <rect x="15.75" y="15.75" width="224.5" height="224.5" rx="56.25" stroke="url(#rtLogoRim)" stroke-width="3.5"/>
+
+  <!-- Minimal Matrix Header Dots & Table Grid Baselines -->
+  <g fill="#E2E8F0" fill-opacity="0.32">
+    <circle cx="58" cy="56" r="4.5"/>
+    <circle cx="76" cy="56" r="4.5"/>
+    <circle cx="94" cy="56" r="4.5"/>
+  </g>
+  <rect x="114" y="52.5" width="84" height="7" rx="3.5" fill="#94A3B8" fill-opacity="0.18"/>
+
+  <g stroke="#94A3B8" stroke-opacity="0.22" stroke-width="5.5" stroke-linecap="round">
+    <line x1="56" y1="96" x2="200" y2="96"/>
+    <line x1="56" y1="138" x2="200" y2="138"/>
+    <line x1="56" y1="180" x2="200" y2="180"/>
+  </g>
+
+  <!-- Baseline Dashed Reference Curve -->
+  <path d="M60 184 C106 178, 138 148, 194 128"
+        stroke="#94A3B8" stroke-opacity="0.42" stroke-width="7.5" stroke-linecap="round" stroke-dasharray="10 12"/>
+
+  <!-- Soft Emerald-Cyan Area Fill under Main Curve -->
+  <path d="M60 176 C108 168, 134 108, 192 82 L192 184 L60 184 Z"
+        fill="url(#rtLogoAreaGrad)" fill-opacity="0.85"/>
+
+  <!-- Primary SOTA Improvement Curve -->
+  <path d="M60 176 C108 168, 134 108, 192 82"
+        stroke="url(#rtLogoCurveGrad)" stroke-width="15.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Optimal Point Halo & Crisp Luminous Node -->
+  <circle cx="192" cy="82" r="24" fill="#38BDF8" fill-opacity="0.24"/>
+  <circle cx="192" cy="82" r="15" fill="#22D3EE" fill-opacity="0.42"/>
+  <circle cx="192" cy="82" r="9.5" fill="#FFFFFF"/>
+</svg>

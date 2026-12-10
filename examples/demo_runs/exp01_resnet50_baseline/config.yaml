@@ -1,0 +1,7 @@
+backbone: resnet50
+lr: 0.001
+optimizer: AdamW
+scheduler: step
+batch_size: 16
+amp: bf16
+weight_decay: 0.01

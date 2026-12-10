@@ -1,0 +1,54 @@
+{
+  "name": "research-table",
+  "version": "1.0.0",
+  "description": "Research-Table: Zero-config local ML experiment tracker, hyperparameter diff matrix, jitter-free uPlot metrics canvas, and AI tuning co-pilot for Google Antigravity.",
+  "license": "MIT",
+  "private": false,
+  "author": "TTNMIXX",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TTNMIXX/Research-Table.git"
+  },
+  "homepage": "https://github.com/TTNMIXX/Research-Table#readme",
+  "bugs": {
+    "url": "https://github.com/TTNMIXX/Research-Table/issues"
+  },
+  "keywords": [
+    "antigravity",
+    "mcp",
+    "mcp-app",
+    "experiment-tracker",
+    "machine-learning",
+    "deep-learning",
+    "tensorboard",
+    "uplot"
+  ],
+  "scripts": {
+    "build:ui": "vite build",
+    "build:server": "node scripts/build-server.mjs",
+    "build": "npm run build:ui && npm run build:server",
+    "test": "vitest run",
+    "dev:ui": "vite build --watch",
+    "install:plugin": "powershell -ExecutionPolicy Bypass -File scripts/install.ps1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "preact": "^11.3.0",
+    "uplot": "^1.6.32",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}

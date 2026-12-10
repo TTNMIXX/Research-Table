@@ -1,0 +1,7 @@
+backbone: convnext_tiny
+lr: 0.004
+optimizer: AdamW
+scheduler: cosine
+batch_size: 32
+amp: fp16_no_scaler
+weight_decay: 0.05

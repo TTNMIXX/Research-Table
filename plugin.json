@@ -1,0 +1,13 @@
+{
+  "name": "research-table",
+  "displayName": "Research-Table",
+  "version": "1.0.0",
+  "description": "零配置本地深度学习实验看板（Research-Table）：自动嗅探 CSV / JSONL / YAML / HuggingFace / YOLO / TensorBoard tfevents，提供极简超参 Diff 矩阵、无抖动平滑曲线、样本并排对比、权重透视与 AI 调参诊断。",
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/TTNMIXX/Research-Table",
+  "suggestedPrompts": [
+    "打开 Research-Table 查看并对比当前项目或演示集的训练实验",
+    "在对话里内联对比各组实验的超参差异与验证集最优指标曲线",
+    "汇总实验目录中的异常告警（NaN / 过拟合）以及可清理的中间权重空间"
+  ]
+}
