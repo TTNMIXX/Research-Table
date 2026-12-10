@@ -1,34 +1,75 @@
 <div align="center">
-  <img src="./assets/logo.png" width="96" height="96" alt="Research-Table Logo" />
+  <img src="./assets/logo.png" width="84" height="84" alt="Research-Table" />
   <h1>Research-Table</h1>
-  <p><strong>Zero-Config Local ML Experiment Tracker, Hyperparameter Diff Matrix & AI Tuning Co-Pilot for Google Antigravity</strong></p>
+  <p>Local experiment comparison, metrics plotting, and checkpoint inspection inside Google Antigravity.</p>
   <p>
-    <a href="./README.zh-CN.md">简体中文文档</a> ·
-    <a href="#features">Features</a> ·
-    <a href="#quick-install">Quick Install</a> ·
-    <a href="#supported-formats">Supported Formats</a>
+    <strong>English</strong> &nbsp;|&nbsp; <a href="./README.zh-CN.md">简体中文</a>
+  </p>
+  <p>
+    <a href="https://github.com/TTNMIXX/Research-Table/releases">
+      <img src="https://img.shields.io/github/v/release/TTNMIXX/Research-Table?style=flat-square&color=0ea5e9" alt="Release" />
+    </a>
+    <a href="https://github.com/TTNMIXX/Research-Table/actions">
+      <img src="https://img.shields.io/github/actions/workflow/status/TTNMIXX/Research-Table/ci.yml?branch=main&style=flat-square&label=CI" alt="CI" />
+    </a>
+    <a href="./LICENSE">
+      <img src="https://img.shields.io/badge/License-MIT-10b981.svg?style=flat-square" alt="License: MIT" />
+    </a>
+    <a href="https://modelcontextprotocol.io">
+      <img src="https://img.shields.io/badge/Protocol-MCP_Apps-6366f1?style=flat-square" alt="MCP Apps" />
+    </a>
+    <a href="./package.json">
+      <img src="https://img.shields.io/badge/Node-%3E%3D18-339933?style=flat-square" alt="Node >= 18" />
+    </a>
   </p>
 </div>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/preview-overview-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/preview-overview-light.png" />
+    <img src="./assets/preview-overview-dark.png" width="100%" alt="Research-Table Comparison Matrix" />
+  </picture>
+</p>
 
-**`Research-Table`** brings a fast, port-free, minimalist deep learning experiment workbench directly inside **Google Antigravity** using the official **MCP Apps (`@modelcontextprotocol/ext-apps`)** standard.
+Research-Table is an MCP App plugin for **Google Antigravity**. Point it at a local `outputs/` or `runs/` folder to compare training runs side-by-side without launching a TensorBoard server, modifying training scripts, or uploading logs.
 
-No heavy TensorBoard servers, no cloud logins, and no code changes required. Point it at your `./outputs` or `./runs` folder to compare runs side-by-side and send structured anomaly diagnostics straight to your AI agent in one click.
+- **Multi-format local scanner**: Reads nested run directories and flat multi-CSV/TSV folders, plus binary TensorBoard `tfevents` in pure TypeScript.
+- **Comparison matrix**: Sortable metrics and hyperparameters, baseline pinning with relative delta pills, sparklines, customizable columns, and a Run Detail Drawer.
+- **Curves and summary bars**: Smooth 60fps `uPlot` time-series charts with EMA smoothing and `NaN`/spike alerts, plus ranked horizontal bars for single-point metrics.
+- **Artifacts and checkpoints**: Side-by-side validation image viewer and read-only checkpoint storage breakdown with safe cleanup commands.
+- **Built-in file inspector**: Preview YAML/JSON configs, summaries, and training logs with syntax highlighting and live search.
+- **Chat context and export**: Copy Markdown or LaTeX (`booktabs`) tables, attach selected runs to chat, and auto-follow host theme and language.
 
-## ✨ Features
+## Preview
 
-- **Zero-Invasion Multi-Framework & Layout Sniffer**: Supports both **per-run subdirectories** (`outputs/exp1/`, `runs/train/exp2/`) and **flat multi-CSV/TSV files** in one folder (`run_a.csv`, `run_b.csv`). Parses CSV/TSV (UTF-8 BOM safe), Ultralytics YOLO `results.csv`, HuggingFace `trainer_state.json` (including `checkpoint-*`), `*.jsonl`, OpenMMLab `scalars.json`, custom `history.json` / multi-phase `training_summary.json` / `validation.json`, YAML/JSON hyperparameters (`metadata.json`, `config.yaml`, CLI `--flags`), and **binary TensorBoard `events.out.tfevents.*` scalars in pure JavaScript (no Python/TensorFlow install needed)**.
-- **Sortable Diff Matrix, Custom Columns & Liquid Glass File Inspector**: Click any header to sort runs by metric/step/duration/hparam, customize displayed metric columns (`Columns`), filter to checked runs (`Selected`), click any run name for a full **Run Detail Drawer** (all hparams, best `@epoch/step`, ranges, CLI command), inspect configs/summaries/logs inside the built-in **Liquid Glass File Inspector** (syntax-highlighted JSON/YAML/logs, live search with match jump & matches-only filter, external editor fallback), or use `Smart Pick` / `Top 5` / `Anomalies` / `All` presets.
-- **Jitter-Free 60fps `uPlot` Canvas + Ranked Summary Bars**: Automatically renders smoothed `uPlot` line charts for time-series metrics and **Ranked Horizontal Bar Charts** (with relative delta badges vs. baseline) for single-point evaluation metrics; features honest X-axis detection (Step / Epoch / Wall-time `s`/`m`/`h`), EMA smoothing with noise shadow, Log scale guard, quick in-tab Run Switcher, and automatic **`NaN`/`Inf` & loss-spike detection**.
-- **Side-by-Side Visual Samples & Storage-Safe Checkpoint Inspector**: Compare validation predictions (`plots/*.png`, `*.jpg`, `*.svg`) with zoom lightbox, visualize Kept vs. Reclaimable storage ratios across `.pt`/`.pth`/`.safetensors`/`.ckpt`/`.npz`/`.onnx`/`.h5`/`.joblib` weights, and copy a ready-to-review **Safe Cleanup Script** (`Remove-Item` / `rm -f`) with one click.
-- **Academic Export & Floating AI Co-Pilot Dock**: Copy results as **Markdown** or publication-ready **LaTeX (`booktabs` with auto-bolded best metrics)**, attach structured diffs/logs directly into chat (`updateModelContext`), trigger **AI Diagnose / Suggest Next**, toggle **10s Live Auto-Refresh**, and switch **English / Simplified Chinese** automatically.
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Time-Series Curves & Anomaly Detection</strong>
+      <br /><br />
+      <img src="./assets/preview-charts-dark.png" width="100%" alt="Charts and anomaly detection" />
+    </td>
+    <td width="50%" align="center">
+      <strong>Visual Samples & Checkpoint Storage</strong>
+      <br /><br />
+      <img src="./assets/preview-artifacts-dark.png" width="100%" alt="Visual samples and checkpoint inspector" />
+    </td>
+  </tr>
+</table>
 
-## 🚀 Quick Install
+<details>
+  <summary>Light theme screenshot</summary>
+  <br />
+  <img src="./assets/preview-overview-light.png" width="100%" alt="Research-Table Light Theme" />
+</details>
 
-Pre-built single-file bundles (`dist/mcp-server.cjs` and `dist/ui.html`) are included, so **no `npm install` or build step is needed** for normal usage:
+## Install
+
+Pre-built single-file bundles (`dist/mcp-server.cjs` and `dist/ui.html`) are committed in the repository, so no `npm install` or build step is required.
 
 ### Windows (PowerShell)
+
 ```powershell
 git clone https://github.com/TTNMIXX/Research-Table.git
 cd Research-Table
@@ -36,30 +77,47 @@ cd Research-Table
 ```
 
 ### macOS / Linux
+
 ```bash
 git clone https://github.com/TTNMIXX/Research-Table.git
 cd Research-Table
 chmod +x scripts/install.sh && ./scripts/install.sh
 ```
 
-Once installed, open **Side Pane (`+`) -> Research-Table**, open it full-screen from the left sidebar, or ask Antigravity:
+## Usage
+
+After installing, open **Side Pane (`+`) -> Research-Table** (or open it full-screen from the sidebar). The first launch loads 4 built-in demo runs (`examples/demo_runs`) so you can explore the views before pointing it at your own directory.
+
+You can also invoke it directly from chat:
+
 - *"Open Research-Table and compare the runs in `./outputs`"*
 - *"Compare `exp01` and `exp02` inline in chat"*
-- *"Summarize any NaN anomalies and reclaimable checkpoints"*
+- *"Summarize training anomalies and reclaimable checkpoints"*
 
-## 📂 Supported Formats
+## Supported Formats
 
 | Ecosystem / Runner | Metric Files | Config & Metadata Files |
 | :--- | :--- | :--- |
-| **PyTorch / Custom CSV** | `metrics.csv`, `log.csv`, `history.csv`, `log.tsv`, or flat `*.csv` | `config.yaml`, `hparams.yaml`, `config.json`, `metadata.json`, `<stem>.yaml` |
-| **Multi-Phase & Eval JSON** | `history.json`, `training_history.json`, `training_summary.json`, `validation.json` | Run-level JSON / CLI flags, `.pt` / `.npz` / `.onnx` / `.joblib` |
-| **Colab Autonomous Runner** | `metrics.csv`, `summary.json` | `status.json` (CLI `--flags`, exit code, duration), `train.log`, `plots/*` |
+| **PyTorch / Custom CSV** | `metrics.csv`, `log.csv`, `history.csv`, `log.tsv`, flat `*.csv` | `config.yaml`, `hparams.yaml`, `config.json`, `metadata.json`, `<stem>.yaml` |
+| **Multi-Phase / Eval JSON** | `history.json`, `training_history.json`, `training_summary.json`, `validation.json` | Run-level JSON / CLI flags, `.pt` / `.npz` / `.onnx` / `.joblib` |
+| **Colab Autonomous Runner** | `metrics.csv`, `summary.json` | `status.json` (CLI flags, duration, exit code), `train.log`, `plots/*` |
 | **Ultralytics YOLO** | `results.csv` | `args.yaml`, validation plots |
 | **HuggingFace / LLaMA-Factory** | `trainer_state.json` (root or `checkpoint-*`), `trainer_log.jsonl` | `training_args.json`, `all_results.json` |
-| **OpenMMLab / MMEngine** | `vis_data/scalars.json` | Run-level `.yaml` / `.json` configs |
+| **OpenMMLab / MMEngine** | `vis_data/scalars.json` | Sibling `.yaml` / `.json` configs |
 | **TensorBoard** | `events.out.tfevents.*` (PyTorch `SummaryWriter` & TF2 `scalar`) | Sibling YAML / JSON configs |
 
-## 🛠 Development
+## FAQ
+
+**Why does switching folders ask for a pasted path instead of opening an OS folder dialog?**  
+MCP App views run inside a sandboxed iframe without native filesystem picker APIs. Paste or type an absolute local path and click **Load & Scan**, or pick an entry from **Recent Roots**.
+
+**How are single-point evaluation runs displayed alongside multi-epoch runs?**  
+Metrics with multiple steps render as `uPlot` curves. Metrics containing a single evaluation point render as ranked horizontal comparison bars with relative deltas against the pinned baseline.
+
+**Does the checkpoint inspector delete weight files automatically?**  
+No. It operates read-only, excludes the newest checkpoint from reclaimable candidates, and only copies a reviewable cleanup command to your clipboard.
+
+## Development
 
 ```bash
 npm install
@@ -68,6 +126,8 @@ npm run build
 npm test
 ```
 
-## 📄 License
+## Releases & License
+
+See [CHANGELOG.md](./CHANGELOG.md) and [GitHub Releases](https://github.com/TTNMIXX/Research-Table/releases) for version history.
 
 Released under the [MIT License](./LICENSE).
